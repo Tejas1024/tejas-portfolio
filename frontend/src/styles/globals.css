@@ -1,0 +1,43 @@
+:root {
+  --ink: #0a0a0f;
+  --ink-2: #111118;
+  --ink-3: #1a1a24;
+  --surface: #16161f;
+  --surface-2: #1e1e2a;
+  --border: rgba(255,255,255,0.07);
+  --border-2: rgba(255,255,255,0.12);
+  --amber: #f59e0b;
+  --amber-dim: #d97706;
+  --amber-glow: rgba(245,158,11,0.15);
+  --text: #e8e8f0;
+  --text-2: #9999b3;
+  --text-3: #5a5a7a;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --radius: 12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { font-family: var(--font-sans); background: var(--ink); color: var(--text); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--amber); color: var(--ink); }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ink-2); }
+::-webkit-scrollbar-thumb { background: var(--surface-2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--amber-dim); }
+a { color: var(--amber); text-decoration: none; }
+button { cursor: pointer; font-family: var(--font-sans); }
+h1, h2, h3 { font-family: var(--font-serif); line-height: 1.2; }
+
+@media (max-width: 768px) {
+  section { padding: 5rem 1.25rem !important; }
+  #hero { padding: 0 1.25rem !important; min-height: 100svh; }
+  h1 { font-size: clamp(2.5rem,12vw,4rem) !important; }
+  .desk-nav { display: none !important; }
+  .burger { display: flex !important; }
+}
+
+@media (max-width: 480px) {
+  section { padding: 4rem 1rem !important; }
+}

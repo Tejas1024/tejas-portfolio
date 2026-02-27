@@ -1,0 +1,57 @@
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Virtual environments (anywhere in project)
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+
+# ── Environment files (NEVER commit) ──────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ── Database ───────────────────────────────────────────
+*.db
+*.sqlite3
+backend/portfolio.db
+
+# ── Logs ──────────────────────────────────────────────
+*.log
+logs/
+
+# ── Node / Frontend ───────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+
+# ── Build outputs ─────────────────────────────────────
+dist/
+build/
+
+# ── OS files ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Deployment ────────────────────────────────────────
+.vercel/
